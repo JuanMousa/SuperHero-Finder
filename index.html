@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Superhero Movies Finder</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>All you need to know about your favourite movie super heroes</h1>
+      <p>Search a superhero and see info + movies. Save your favourites.</p>
+    </header>
+
+    <main>
+      <!-- Search-->
+      <section aria-labelledby="search-title">
+        <h2 id="search-title">Search</h2>
+
+        <form id="searchForm" autocomplete="off">
+          <label for="heroInput">Superhero name</label>
+          <input
+            id="heroInput"
+            name="heroInput"
+            type="text"
+            placeholder="e.g. Batman"
+            required
+          />
+
+          <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <!-- status/errors for API accessibility -->
+        <p id="statusMsg" role="status" aria-live="polite"></p>
+      </section>
+
+      <!-- Result-->
+      <section aria-labelledby="result-title">
+        <h2 id="result-title">Result</h2>
+
+        <article id="heroResult" aria-label="Superhero result">
+          <p>No hero selected yet. Search above.</p>
+        </article>
+      </section>
+
+      <!--Favourites-->
+      <section aria-labelledby="fav-title">
+        <h2 id="fav-title">Favourites</h2>
+
+        <div id="favourites" aria-label="Saved favourites">
+          <p>No favourites yet.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>Built for the technical assessment PowerCoders.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
